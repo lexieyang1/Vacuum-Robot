@@ -1,0 +1,136 @@
+2026-03-25 19:44:50,735 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-25 19:44:50,737 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我当前所在位置的天气怎么样？
+2026-03-25 19:45:44,802 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-25 19:45:44,804 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我当前所在位置的天气怎么样？
+2026-03-25 19:53:12,181 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-25 19:53:12,183 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我当前所在位置的天气怎么样？
+2026-03-25 19:53:15,647 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_user_location
+2026-03-25 19:53:15,647 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{}
+2026-03-25 19:53:15,650 - agent - INFO - middleware.py:40 - [tool monitor]工具get_user_location调用成功
+2026-03-25 19:53:15,683 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-25 19:53:15,684 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 杭州
+2026-03-25 19:53:20,286 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_weather_by_city
+2026-03-25 19:53:20,286 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'city': '杭州', 'extensions': 'base'}
+2026-03-25 19:53:20,689 - agent - INFO - middleware.py:40 - [tool monitor]工具get_weather_by_city调用成功
+2026-03-25 19:53:22,732 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-25 19:53:22,733 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | {
+  "city": "杭州市",
+  "adcode": "330100",
+  "weather": "阴",
+  "temperature": "16",
+  "winddirection": "东",
+  "windpower": "≤3",
+  "humidity": "49",
+  "reporttime": "2026-03-25 19:36:04"
+}
+2026-03-25 19:54:14,764 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-25 19:54:14,764 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我当前所在位置的天气怎么样？
+2026-03-25 19:54:21,177 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_user_location
+2026-03-25 19:54:21,178 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'lat': '40.158153', 'lng': '116.2850282'}
+2026-03-25 19:54:21,293 - agent - INFO - middleware.py:40 - [tool monitor]工具get_user_location调用成功
+2026-03-25 19:54:21,339 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-25 19:54:21,339 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 北京市
+2026-03-25 19:54:23,988 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_weather_by_city
+2026-03-25 19:54:23,989 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'city': '北京市', 'extensions': 'all'}
+2026-03-25 19:54:24,248 - agent - INFO - middleware.py:40 - [tool monitor]工具get_weather_by_city调用成功
+2026-03-25 19:54:39,320 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-25 19:54:39,320 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | {
+  "city": "北京市",
+  "adcode": "110000",
+  "reporttime": "2026-03-25 19:38:13",
+  "casts": [
+    {
+      "date": "2026-03-25",
+      "week": "3",
+      "dayweather": "晴",
+      "nightweather": "晴",
+      "daytemp": "24",
+      "nighttemp": "10",
+      "daywind": "南",
+      "nightwind": "南",
+      "daypower": "1-3",
+      "nightpower": "1-3",
+      "daytemp_float": "24.0",
+      "nighttemp_float": "10.0"
+    },
+    {
+      "date": "2026-03-26",
+      "week": "4",
+      "dayweather": "多云",
+      "nightweather": "多云",
+      "daytemp": "25",
+      "nighttemp": "10",
+      "daywind": "北",
+      "nightwind": "北",
+      "daypower": "1-3",
+      "nightpower": "1-3",
+      "daytemp_float": "25.0",
+      "nighttemp_float": "10.0"
+    },
+    {
+      "date": "2026-03-27",
+      "week": "5",
+      "dayweather": "多云",
+      "nightweather": "多云",
+      "daytemp": "21",
+      "nighttemp": "9",
+      "daywind": "南",
+      "nightwind": "南",
+      "daypower": "1-3",
+      "nightpower": "1-3",
+      "daytemp_float": "21.0",
+      "nighttemp_float": "9.0"
+    },
+    {
+      "date": "2026-03-28",
+      "week": "6",
+      "dayweather": "阴",
+      "nightweather": "小雨",
+      "daytemp": "19",
+      "nighttemp": "7",
+      "daywind": "南",
+      "nightwind": "南",
+      "daypower": "1-3",
+      "nightpower": "1-3",
+      "daytemp_float": "19.0",
+      "nighttemp_float": "7.0"
+    }
+  ]
+}
+2026-03-25 20:04:34,568 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-25 20:04:34,568 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我当前所在位置的天气怎么样？
+2026-03-25 20:04:43,204 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_user_location
+2026-03-25 20:04:43,206 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'lat': '40.158153', 'lng': '116.2850282'}
+2026-03-25 20:04:43,484 - agent - INFO - middleware.py:40 - [tool monitor]工具get_user_location调用成功
+2026-03-25 20:04:43,532 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-25 20:04:43,533 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 北京市
+2026-03-25 20:04:46,838 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_weather_by_city
+2026-03-25 20:04:46,839 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'city': '北京市', 'extensions': 'base'}
+2026-03-25 20:04:47,120 - agent - INFO - middleware.py:40 - [tool monitor]工具get_weather_by_city调用成功
+2026-03-25 20:04:49,227 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-25 20:04:49,229 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | {
+  "city": "北京市",
+  "adcode": "110000",
+  "weather": "霾",
+  "temperature": "18",
+  "winddirection": "东",
+  "windpower": "≤3",
+  "humidity": "37",
+  "reporttime": "2026-03-25 19:38:13"
+}
+2026-03-25 20:07:31,203 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-25 20:07:31,203 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 南京的天气怎么样？
+2026-03-25 20:07:36,993 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_weather_by_city
+2026-03-25 20:07:36,995 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'city': '南京', 'extensions': 'base'}
+2026-03-25 20:07:37,384 - agent - INFO - middleware.py:40 - [tool monitor]工具get_weather_by_city调用成功
+2026-03-25 20:07:39,587 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-25 20:07:39,587 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | {
+  "city": "南京市",
+  "adcode": "320100",
+  "weather": "多云",
+  "temperature": "15",
+  "winddirection": "南",
+  "windpower": "≤3",
+  "humidity": "60",
+  "reporttime": "2026-03-25 20:04:55"
+}

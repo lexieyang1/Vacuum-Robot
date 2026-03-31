@@ -1,0 +1,7 @@
+
+main_prompt_path: prompts/main_prompt.txt
+rag_summarize_prompt_path: prompts/rag_summarize.txt
+report_prompt_path: prompts/report_prompt.txt
+memory_compress_prompt_path: prompts/memory_compress_prompt.txt
+memory_extract_prompt_path: prompts/memory_extract_prompt.txt
+rag_rerank_prompt_path: prompts/rag_rerank_prompt.txt

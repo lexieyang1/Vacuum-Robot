@@ -1,0 +1,202 @@
+2026-03-24 00:04:36,074 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-24 00:04:36,075 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我家里毛发比较多（有猫/狗）。我的扫拖一体机器人型号是 X5 Pro。我的偏好是：噪音要尽量小（睡觉不想吵）、尽量省耗材和省更换频率、同时要效率高。你先记住这些。
+2026-03-24 00:04:57,543 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-24 00:04:57,543 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 最近它出现吸力变弱、拖地/清洁后地面还有明显灰尘的情况，尤其在毛发多的区域更严重。
+2026-03-24 00:05:10,796 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:05:10,796 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': 'X5 Pro 扫拖一体机 宠物毛发 吸力变弱 清洁后仍有灰尘 故障排查 维护建议'}
+2026-03-24 00:05:15,050 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 00:05:16,784 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-24 00:05:16,785 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | X5 Pro扫拖一体机在处理宠物毛发时若出现吸力变弱、清洁后仍有灰尘的情况，可按以下步骤排查与维护：首先检查主刷和边刷是否缠绕宠物毛发，及时清理；其次确认尘盒是否已满或滤网是否堵塞，需清空尘盒并清洗或更换滤网；同时检查吸口是否有异物堵塞，确保风道畅通；建议定期清理滚刷和滤网，避免毛发堆积影响吸力。
+2026-03-24 00:08:05,810 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-24 00:08:05,810 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我尝试过清理尘盒和滚刷，但还是会这样吸力变弱、地面残留。请你告诉我下一步该怎么排查？
+2026-03-24 00:08:08,416 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:08:08,417 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': 'X5 Pro 吸力变弱 地面残留 清理尘盒滚刷后仍无效 排查步骤'}
+2026-03-24 00:08:12,377 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 00:08:13,263 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-24 00:08:13,264 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 排查步骤包括：检查尘盒是否安装到位、确认滤网是否堵塞或需清洗、查看吸口是否有异物卡住、核实滚刷是否缠绕毛发影响转动、尝试重置机器或联系售后检测电机是否故障。
+2026-03-24 00:08:16,263 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:08:16,264 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': 'X5 Pro 滤网清洗方法 更换周期 宠物家庭'}
+2026-03-24 00:08:25,054 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 00:08:25,642 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有9条消息。
+2026-03-24 00:08:25,643 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | X5 Pro滤网支持水洗清洁，建议每2-4周清洗一次；在宠物家庭等高污染环境中，建议每3-6个月更换滤网。
+2026-03-24 00:08:31,036 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:08:31,037 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': 'X5 Pro 吸口风道堵塞 毛发清理方法'}
+2026-03-24 00:08:35,213 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 00:08:36,327 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有11条消息。
+2026-03-24 00:08:36,327 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | X5 Pro吸口风道堵塞时，可先关闭电源，拆下吸头和尘盒，用附赠的清洁刷或细长工具（如镊子）清除缠绕在滚刷和风道入口处的毛发；若毛发深入风道内部，建议联系售后或前往专业维修点处理，避免自行拆机造成损坏。
+2026-03-24 00:09:17,443 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-24 00:09:17,443 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 给我一个“最省时间的 3 步排查清单”，先从最可能、最省耗材的开始。
+2026-03-24 00:09:21,178 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:09:21,179 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': 'X5 Pro 吸力变弱 地面残留灰尘 宠物毛发多 最简排查步骤 省耗材'}
+2026-03-24 00:09:25,608 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 00:09:26,303 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有9条消息。
+2026-03-24 00:09:26,304 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 检查主刷是否缠绕宠物毛发并清理；清空尘盒并确认未满；查看滤网是否堵塞，必要时清洁或更换；确认吸力模式未被调低。
+2026-03-24 00:10:13,778 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有9条消息。
+2026-03-24 00:10:13,778 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 今天又出现同样的问题：毛发多区域吸力变弱、清洁后仍有灰尘。我这次只清理了HEPA/滤网和尘盒，问题仍没明显改善。
+2026-03-24 00:10:46,796 - agent - ERROR - long_term_memory_service.py:231 - [LongTermMemoryService] async job failed: 'Input to PromptTemplate is missing variables {\'\\n  "facts"\'}.  Expected: [\'\\n  "facts"\', \'evidence_summary\'] Received: [\'evidence_summary\']\nNote: if you intended {\n  "facts"} to be part of the string and not a variable, please escape it with double curly braces like: \'{{\n  "facts"}}\'.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/INVALID_PROMPT_INPUT '
+2026-03-24 00:11:37,168 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有11条消息。
+2026-03-24 00:11:37,169 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 不需要重复上次型号了，结合我对“噪音小、省耗材”的偏好，给我下一步最优先的处理建议。针对“吸力变弱+毛发多区域”的问题，怎么做最省事？
+2026-03-24 00:12:48,047 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有13条消息。
+2026-03-24 00:12:48,047 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 毛发多的时候，如果要尽量静音模式/噪音小，你建议有哪些使用注意事项？
+2026-03-24 00:12:49,878 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:12:49,879 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': '扫拖一体机器人 宠物家庭 静音模式 使用注意事项 毛发多'}
+2026-03-24 00:12:53,377 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 00:12:54,319 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有15条消息。
+2026-03-24 00:12:54,320 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 宠物家庭使用扫拖一体机器人时，应开启静音模式以减少噪音干扰；由于宠物毛发较多，需定期清理滚刷和边刷，防止缠绕影响清洁效果；同时注意及时清空尘盒并检查滤网，避免堵塞。
+2026-03-24 00:13:55,141 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有15条消息。
+2026-03-24 00:13:55,142 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 如果真的要更换耗材（比如滤网/刷头），你觉得哪种选择更省耗材、同时更能改善吸力变弱？
+2026-03-24 00:13:59,507 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:13:59,508 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': 'X5 Pro 扫拖一体机 耗材更换 滤网 滚刷 吸力恢复 宠物家庭 省耗材推荐'}
+2026-03-24 00:14:02,941 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 00:14:03,939 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有17条消息。
+2026-03-24 00:14:03,940 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | X5 Pro扫拖一体机在宠物家庭使用中，建议定期更换滤网和滚刷以维持吸力；官方推荐使用原厂耗材，可有效延长机器寿命并保障清洁效果；为节省耗材成本，可选择高耐用性滤网和可水洗滚刷型号。
+2026-03-24 00:14:06,253 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:14:06,254 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': '扫地机器人滤网类型对比 HEPA 可水洗 长效 宠物毛发'}
+2026-03-24 00:14:09,412 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 00:14:10,556 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有19条消息。
+2026-03-24 00:14:10,556 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | HEPA滤网过滤效率高，可有效捕捉微小颗粒和过敏原；可水洗滤网便于清洁重复使用，但过滤性能可能随清洗次数下降；长效滤网使用寿命较长，减少更换频率；针对宠物毛发，部分滤网设计有专门拦截结构，但需定期清理以防堵塞。
+2026-03-24 00:14:16,634 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:14:16,634 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': '扫地机器人滚刷类型 防缠绕 胶毛一体 可水洗 宠物家庭'}
+2026-03-24 00:14:18,285 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 00:14:18,584 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 00:14:18,585 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 胶毛一体滚刷具备防缠绕特性，可水洗，适合宠物家庭使用。
+2026-03-24 00:15:07,936 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有17条消息。
+2026-03-24 00:15:07,938 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我希望你把针对“吸力变弱+毛发多区域”的保养频率做个建议：多久做一次、尽量别太频繁拆机。
+2026-03-24 00:16:04,166 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有19条消息。
+2026-03-24 00:16:04,167 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 又复发了同样的吸力变弱（毛发多区域）。这次我不想拆太久，请你给我最短流程的处理步骤。
+2026-03-24 00:16:37,316 - agent - ERROR - long_term_memory_service.py:231 - [LongTermMemoryService] async job failed: 'Input to PromptTemplate is missing variables {\'\\n  "facts"\'}.  Expected: [\'\\n  "facts"\', \'evidence_summary\'] Received: [\'evidence_summary\']\nNote: if you intended {\n  "facts"} to be part of the string and not a variable, please escape it with double curly braces like: \'{{\n  "facts"}}\'.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/INVALID_PROMPT_INPUT '
+2026-03-24 00:19:49,711 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 00:19:49,712 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 请用一句话概括：我最在意的偏好是什么？以及我最常见的故障事实是什么？（尽量简短、不要废话）
+2026-03-24 00:20:38,913 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 00:20:38,913 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我的设备型号是什么？如果以后再出现“吸力变弱+灰尘残留”，你建议我优先按什么顺序处理？
+2026-03-24 00:22:05,419 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 00:22:05,420 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我想让你给一个“长期省耗材的故障预防策略”，重点围绕吸力变弱和毛发问题。
+2026-03-24 00:22:13,641 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:22:13,641 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': '扫地机器人长期省耗材 预防吸力变弱 毛发缠绕 宠物家庭'}
+2026-03-24 00:22:21,552 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 00:22:22,688 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有23条消息。
+2026-03-24 00:22:22,688 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 针对宠物家庭，为长期节省耗材、预防吸力变弱及毛发缠绕问题，建议选择具备防缠绕滚刷设计（如胶毛一体滚刷或V型刷毛）、大吸力（通常2000Pa以上）、易清理尘盒和滤网的扫地机器人，并定期维护滚刷与滤网以维持吸力。
+2026-03-24 00:22:30,968 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:22:30,968 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': 'X5 Pro 扫拖一体机 防缠绕设计 耗材寿命维护建议'}
+2026-03-24 00:22:36,623 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 00:22:37,300 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有25条消息。
+2026-03-24 00:22:37,301 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | X5 Pro 扫拖一体机采用防缠绕设计，有效减少毛发缠绕问题；建议定期清理滚刷和边刷，及时更换滤网和拖布以延长耗材使用寿命。
+2026-03-24 00:23:04,443 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 00:23:04,443 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 把我常见故障总结成 3 点，并分别给一个对应的处理建议。
+2026-03-24 00:23:10,256 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:23:10,257 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': 'X5 Pro 宠物家庭常见故障 吸力变弱 灰尘残留 毛发缠绕'}
+2026-03-24 00:23:14,867 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 00:23:16,069 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有23条消息。
+2026-03-24 00:23:16,070 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | X5 Pro在宠物家庭使用中常见故障包括吸力变弱、灰尘残留和毛发缠绕。吸力变弱可能由滤网堵塞或集尘盒满导致；灰尘残留通常因边刷磨损或主刷被毛发缠绕影响清扫效果；毛发缠绕多发生在主刷和边刷部位，需定期清理以维持正常工作。
+2026-03-24 00:23:43,248 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 00:23:43,250 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 回忆我之前说过的：设备型号、我对噪音和省耗材的偏好分别是什么？然后给我一个“静音+省耗材”的吸力变弱处理方案（尽量可执行、别太长）。
+2026-03-24 00:24:00,888 - agent - ERROR - long_term_memory_service.py:231 - [LongTermMemoryService] async job failed: 'Input to PromptTemplate is missing variables {\'\\n  "facts"\'}.  Expected: [\'\\n  "facts"\', \'evidence_summary\'] Received: [\'evidence_summary\']\nNote: if you intended {\n  "facts"} to be part of the string and not a variable, please escape it with double curly braces like: \'{{\n  "facts"}}\'.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/INVALID_PROMPT_INPUT '
+2026-03-24 00:28:49,172 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 00:28:49,173 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我家有宠物，毛发很多。我的扫拖一体机器人型号是 X5 Pro。我的偏好是：噪音要小、尽量省耗材。
+2026-03-24 00:29:14,316 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 00:29:14,317 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 最近经常出现吸力变弱，清洁后地面还有灰尘，尤其在毛发多的区域。
+2026-03-24 00:29:19,245 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:29:19,246 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': 'X5 Pro 吸力变弱 毛发多区域 灰尘残留 原因与处理'}
+2026-03-24 00:29:24,866 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 00:29:26,149 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有23条消息。
+2026-03-24 00:29:26,150 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | X5 Pro吸力变弱、毛发多区域灰尘残留的原因可能包括：主刷或边刷被毛发缠绕导致转动受阻，尘盒未及时清理造成风道堵塞，滤网脏污影响气流通过。处理方法为：定期清理主刷和边刷上的缠绕毛发，清空尘盒并清洗滤网（若为可水洗类型），确保风道畅通。
+2026-03-24 00:30:04,837 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 00:30:04,838 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我已经清理过尘盒和滚刷，但问题还是反复出现。
+2026-03-24 00:30:16,796 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:30:16,796 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': 'X5 Pro 吸力变弱反复出现 毛发多 风道堵塞 无需拆机处理方法'}
+2026-03-24 00:30:21,561 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 00:30:22,647 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有23条消息。
+2026-03-24 00:30:22,648 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | X5 Pro吸力变弱多因毛发导致风道堵塞，可尝试无需拆机的清理方法：先清空尘盒，再用附赠的清洁刷从进风口和出风口两端反复疏通风道，重点清理滚刷和滤网处缠绕的毛发，确保风道畅通即可恢复吸力。
+2026-03-24 00:30:45,448 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 00:30:45,449 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 请给我一个优先级最高、最省时间的排查顺序，尽量减少拆机和耗材更换。
+2026-03-24 00:31:23,685 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 00:31:23,686 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 今天又复发同样问题：毛发多区域吸力变弱、地面残留，我只清理了滤网和尘盒，效果不明显。
+2026-03-24 00:31:56,870 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 00:31:56,871 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 请结合我的偏好（静音、省耗材）和我这个型号，给我最短处理方案。
+2026-03-24 00:31:59,608 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:31:59,608 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': 'X5 Pro 宠物家庭 静音省耗材 吸力变弱 最短处理方案'}
+2026-03-24 00:32:02,402 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 00:32:02,586 - agent - INFO - long_term_memory_service.py:165 - [LongTermMemoryService] write_facts done: 3
+2026-03-24 00:32:03,140 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有23条消息。
+2026-03-24 00:32:03,140 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | X5 Pro吸力变弱时，最短处理方案为清理尘盒和滤网，检查吸口是否被宠物毛发堵塞，并确保使用原装耗材以维持静音与省耗材性能。
+2026-03-24 16:43:12,018 - agent - ERROR - vector_store.py:141 - [加载知识库]D:\Lexie资料\项目\Agent\代码\AI大模型RAG与智能体开发_Agent项目\data\扫地机器人100问.pdf加载失败：`pypdf` package not found, please install it with `pip install pypdf`
+Traceback (most recent call last):
+  File "D:\Lexie资料\项目\Agent\代码\AI大模型RAG与智能体开发_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 359, in lazy_parse
+    import pypdf
+ModuleNotFoundError: No module named 'pypdf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Lexie资料\项目\Agent\代码\AI大模型RAG与智能体开发_Agent项目\rag\vector_store.py", line 118, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Lexie资料\项目\Agent\代码\AI大模型RAG与智能体开发_Agent项目\rag\vector_store.py", line 89, in get_file_documents
+    return pdf_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Lexie资料\项目\Agent\代码\AI大模型RAG与智能体开发_Agent项目\utils\file_handler.py", line 65, in pdf_loader
+    return PyPDFLoader(filepath, passwd).load() # PyPDFLoader(filepath, passwd).load() 是用于加载PDF文件
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Lexie资料\项目\Agent\代码\AI大模型RAG与智能体开发_Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Lexie资料\项目\Agent\代码\AI大模型RAG与智能体开发_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\Lexie资料\项目\Agent\代码\AI大模型RAG与智能体开发_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 361, in lazy_parse
+    raise ImportError(
+ImportError: `pypdf` package not found, please install it with `pip install pypdf`
+2026-03-24 16:43:17,177 - agent - INFO - vector_store.py:138 - [加载知识库]D:\Lexie资料\项目\Agent\代码\AI大模型RAG与智能体开发_Agent项目\data\扫地机器人100问2.txt 内容加载成功
+2026-03-24 16:43:21,326 - agent - INFO - vector_store.py:138 - [加载知识库]D:\Lexie资料\项目\Agent\代码\AI大模型RAG与智能体开发_Agent项目\data\扫拖一体机器人100问.txt 内容加载成功
+2026-03-24 16:43:31,560 - agent - INFO - vector_store.py:138 - [加载知识库]D:\Lexie资料\项目\Agent\代码\AI大模型RAG与智能体开发_Agent项目\data\故障排除.txt 内容加载成功
+2026-03-24 16:43:37,519 - agent - INFO - vector_store.py:138 - [加载知识库]D:\Lexie资料\项目\Agent\代码\AI大模型RAG与智能体开发_Agent项目\data\维护保养.txt 内容加载成功
+2026-03-24 16:43:41,376 - agent - INFO - vector_store.py:138 - [加载知识库]D:\Lexie资料\项目\Agent\代码\AI大模型RAG与智能体开发_Agent项目\data\选购指南.txt 内容加载成功
+2026-03-24 17:06:44,552 - agent - WARNING - rag_service.py:127 - [RagSummarizeService] BM25 init failed, fallback to dense only: Could not import rank_bm25, please install with `pip install rank_bm25`.
+2026-03-24 17:06:44,553 - agent - WARNING - rag_service.py:146 - [RagSummarizeService] cross-encoder reranker unavailable, fallback to hybrid: Could not import sentence_transformers python package. Please install it with `pip install sentence-transformers`.
+2026-03-24 21:13:30,804 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 21:13:30,806 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我现在在哪个城市？
+2026-03-24 21:13:33,433 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_user_location
+2026-03-24 21:13:33,433 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{}
+2026-03-24 21:13:33,433 - agent - INFO - middleware.py:40 - [tool monitor]工具get_user_location调用成功
+2026-03-24 21:13:33,468 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有23条消息。
+2026-03-24 21:13:33,469 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 杭州
+2026-03-24 21:25:47,641 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 21:25:47,642 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我现在在那个城市？
+2026-03-24 21:26:22,038 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 21:26:22,038 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我当前在哪个城市？
+2026-03-24 21:31:49,234 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 21:31:49,236 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我当前在哪个城市？
+2026-03-24 21:31:52,951 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_user_location
+2026-03-24 21:31:52,954 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'lat': '40.15812909999999', 'lng': '116.28506859999999'}
+2026-03-24 21:31:52,957 - agent - ERROR - middleware.py:50 - 工具get_user_location调用失败，原因：'StructuredTool' object is not callable
+2026-03-24 21:34:58,783 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 21:34:58,783 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我当前在哪个城市？
+2026-03-24 21:35:02,029 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_user_location
+2026-03-24 21:35:02,030 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'lat': '40.15816619999999', 'lng': '116.28501369999998'}
+2026-03-24 21:35:02,034 - agent - INFO - middleware.py:40 - [tool monitor]工具get_user_location调用成功
+2026-03-24 21:35:02,490 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有23条消息。
+2026-03-24 21:35:02,491 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 高德API Key未配置，请设置环境变量 GAODE_WEB_API_KEY
+2026-03-24 21:35:03,833 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_user_location
+2026-03-24 21:35:03,834 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{}
+2026-03-24 21:35:03,835 - agent - INFO - middleware.py:40 - [tool monitor]工具get_user_location调用成功
+2026-03-24 21:35:04,282 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有25条消息。
+2026-03-24 21:35:04,282 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 高德API Key未配置，请设置环境变量 GAODE_WEB_API_KEY
+2026-03-24 21:35:28,564 - agent - INFO - long_term_memory_service.py:165 - [LongTermMemoryService] write_facts done: 3
+2026-03-24 21:42:25,863 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 21:42:25,865 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我当前在哪个城市？
+2026-03-24 21:42:28,700 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_user_location
+2026-03-24 21:42:28,700 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'lat': '40.158168999999994', 'lng': '116.28501242857143'}
+2026-03-24 21:42:29,071 - agent - INFO - middleware.py:40 - [tool monitor]工具get_user_location调用成功
+2026-03-24 21:42:29,121 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有23条消息。
+2026-03-24 21:42:29,122 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 昌平区
+2026-03-24 21:43:42,156 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有21条消息。
+2026-03-24 21:43:42,157 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 我当前所在位置的天气怎么样？
+2026-03-24 21:43:48,006 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_user_location
+2026-03-24 21:43:48,008 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'lat': '40.158168999999994', 'lng': '116.28501242857143'}
+2026-03-24 21:43:48,325 - agent - INFO - middleware.py:40 - [tool monitor]工具get_user_location调用成功
+2026-03-24 21:43:48,378 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有23条消息。
+2026-03-24 21:43:48,380 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 昌平区
+2026-03-24 21:43:52,407 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_weather_by_city
+2026-03-24 21:43:52,408 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'city': '北京', 'extensions': 'all'}
+2026-03-24 21:43:52,721 - agent - INFO - middleware.py:40 - [tool monitor]工具get_weather_by_city调用成功
+2026-03-24 21:44:04,811 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有25条消息。
+2026-03-24 21:44:04,812 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | {'city': '北京市', 'adcode': '110000', 'reporttime': '2026-03-24 21:38:14', 'casts': [{'date': '2026-03-24', 'week': '2', 'dayweather': '晴', 'nightweather': '晴', 'daytemp': '20', 'nighttemp': '7', 'daywind': '南', 'nightwind': '南', 'daypower': '1-3', 'nightpower': '1-3', 'daytemp_float': '20.0', 'nighttemp_float': '7.0'}, {'date': '2026-03-25', 'week': '3', 'dayweather': '晴', 'nightweather': '多云', 'daytemp': '25', 'nighttemp': '9', 'daywind': '西南', 'nightwind': '西南', 'daypower': '1-3', 'nightpower': '1-3', 'daytemp_float': '25.0', 'nighttemp_float': '9.0'}, {'date': '2026-03-26', 'week': '4', 'dayweather': '多云', 'nightweather': '多云', 'daytemp': '24', 'nighttemp': '8', 'daywind': '东北', 'nightwind': '东北', 'daypower': '1-3', 'nightpower': '1-3', 'daytemp_float': '24.0', 'nighttemp_float': '8.0'}, {'date': '2026-03-27', 'week': '5', 'dayweather': '晴', 'nightweather': '多云', 'daytemp': '19', 'nighttemp': '5', 'daywind': '西南', 'nightwind': '西南', 'daypower': '1-3', 'nightpower': '1-3', 'daytemp_float': '19.0', 'nighttemp_float': '5.0'}]}

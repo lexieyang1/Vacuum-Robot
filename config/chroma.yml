@@ -1,0 +1,13 @@
+collection_name: agent # 向量库名称
+persist_directory: chroma_db # 向量库持久化目录
+k: 3 # 相似度最高的k个文档
+candidate_k: 18 # Hybrid/重排阶段候选文档数
+hybrid_weights: [0.5, 0.5] # Dense 与 BM25 融合权重 [dense, bm25]
+cross_encoder_model_name: BAAI/bge-reranker-base # 交叉编码器重排模型
+data_path: data # 知识文件路径
+md5_hex_store: md5.text # 已处理文件的md5记录文件
+allow_knowledge_file_type: ["txt", "pdf"] # 允许的知识文件类型
+
+chunk_size: 200 # 分片大小 200是每次分片的大小
+chunk_overlap: 20 # 分片重叠, 20是每次分片的重叠字数
+separators: ["\n\n", "\n", ".", "!", "?", "。", "！", "？", " ", ""] # 分隔符

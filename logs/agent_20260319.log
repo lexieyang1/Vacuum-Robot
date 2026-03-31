@@ -1,0 +1,107 @@
+2026-03-19 00:05:50,872 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-19 00:05:50,873 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 帮我生成月度总结
+2026-03-19 00:05:55,607 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_user_id
+2026-03-19 00:05:55,608 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{}
+2026-03-19 00:05:55,609 - agent - INFO - middleware.py:40 - [tool monitor]工具get_user_id调用成功
+2026-03-19 00:05:55,667 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-19 00:05:55,668 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 1003
+2026-03-19 00:06:00,456 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_current_month
+2026-03-19 00:06:00,456 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{}
+2026-03-19 00:06:00,456 - agent - INFO - middleware.py:40 - [tool monitor]工具get_current_month调用成功
+2026-03-19 00:06:00,555 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-19 00:06:00,557 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 2025-11
+2026-03-19 00:06:05,613 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：fill_context_for_report
+2026-03-19 00:06:05,614 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{}
+2026-03-19 00:06:05,615 - agent - INFO - middleware.py:40 - [tool monitor]工具fill_context_for_report调用成功
+2026-03-19 00:06:05,932 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-19 00:06:05,933 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-03-19 00:06:09,823 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：fetch_external_data
+2026-03-19 00:06:09,824 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'user_id': '1003', 'month': '2025-11'}
+2026-03-19 00:06:09,847 - agent - INFO - middleware.py:40 - [tool monitor]工具fetch_external_data调用成功
+2026-03-19 00:06:11,112 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有9条消息。
+2026-03-19 00:06:11,113 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | {"特征": "90㎡ | 1狗 | 短毛地毯", "效率": "毛发清理:94%\\n地毯增压使用:18次/月", "耗材": "胶刷寿命:剩余35天\\n尘盒清理:每2天", "对比": "毛发处理效率前10%"}
+2026-03-19 00:06:20,771 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-19 00:06:20,772 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': '扫地机器人毛发清理和地毯清洁最佳实践'}
+2026-03-19 00:06:26,562 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-19 00:06:28,410 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有11条消息。
+2026-03-19 00:06:28,412 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 扫地机器人在清理毛发和地毯时，应选择配备防缠绕滚刷（如V型或胶毛一体滚刷）的机型，以减少毛发缠绕；定期清理滚刷和边刷上的缠绕物，保持吸力畅通；针对地毯清洁，建议开启自动增压或地毯增强模式，提升吸力以深入清除灰尘和碎屑；部分高端机型具备自动识别地毯并抬高拖布功能，避免打湿地毯。使用后及时清空尘盒并维护滤网，有助于维持清洁效率。
+2026-03-19 00:06:35,404 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-19 00:06:35,404 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': '扫地机器人耗材更换周期和保养建议'}
+2026-03-19 00:06:49,604 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-19 00:06:51,513 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有13条消息。
+2026-03-19 00:06:51,515 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 扫地机器人耗材更换周期和保养建议如下：  
+- 边刷建议每3个月更换一次；  
+- 主刷（滚刷）建议每6个月更换一次；  
+- 滤网建议每月清洗一次，每6个月更换一次；  
+- 尘盒建议每次使用后清空并定期清洗；  
+- 传感器建议每周用干布擦拭，避免灰尘堆积影响导航；  
+- 电池无需用户自行更换，若续航明显下降可联系售后检测。
+2026-03-19 00:14:29,618 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-19 00:14:29,618 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 生成月报
+2026-03-19 00:14:32,413 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：fill_context_for_report
+2026-03-19 00:14:32,413 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{}
+2026-03-19 00:14:32,415 - agent - INFO - middleware.py:40 - [tool monitor]工具fill_context_for_report调用成功
+2026-03-19 00:14:32,733 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-19 00:14:32,734 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-03-19 00:14:37,131 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_user_id
+2026-03-19 00:14:37,131 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{}
+2026-03-19 00:14:37,133 - agent - INFO - middleware.py:40 - [tool monitor]工具get_user_id调用成功
+2026-03-19 00:14:37,191 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-19 00:14:37,192 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 1005
+2026-03-19 00:14:39,079 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_current_month
+2026-03-19 00:14:39,080 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{}
+2026-03-19 00:14:39,081 - agent - INFO - middleware.py:40 - [tool monitor]工具get_current_month调用成功
+2026-03-19 00:14:39,178 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-19 00:14:39,178 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 2025-09
+2026-03-19 00:14:43,526 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：fetch_external_data
+2026-03-19 00:14:43,526 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'user_id': '1005', 'month': '2025-09'}
+2026-03-19 00:14:43,537 - agent - INFO - middleware.py:40 - [tool monitor]工具fetch_external_data调用成功
+2026-03-19 00:14:44,909 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有9条消息。
+2026-03-19 00:14:44,909 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | {"特征": "120㎡ | 老人 | 防滑砖", "效率": "手动操作占比:90%\\n定时清扫使用率:4次/周", "耗材": "电池衰减:28%\\n水箱首次激活:使用2次", "对比": "语音控制功能调试完成+操作教学中"}
+2026-03-19 00:14:47,435 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-19 00:14:47,436 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': '扫地机器人电池衰减28%保养建议'}
+2026-03-19 00:14:49,996 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-19 00:14:50,775 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有11条消息。
+2026-03-19 00:14:50,775 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 电池衰减28%属于正常老化范围，建议避免长时间满电或空电存放，定期使用并保持电量在20%-80%之间，避免高温环境充电，以延长电池寿命。
+2026-03-19 00:15:00,206 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-19 00:15:00,207 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': '老人使用扫地机器人操作建议'}
+2026-03-19 00:15:09,276 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-19 00:15:10,512 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有13条消息。
+2026-03-19 00:15:10,512 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 为方便老人使用扫地机器人，建议选择操作简单、具备一键启动功能的型号；优先考虑带有语音提示或大字体显示屏的产品；确保充电座放置在固定且无障碍的位置；定期帮助清理尘盒和滚刷；必要时可设置虚拟墙限制清扫区域，避免复杂操作。
+2026-03-19 00:15:11,995 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-19 00:15:11,995 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': '防滑砖地面扫地机器人使用建议'}
+2026-03-19 00:15:15,006 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-19 00:15:16,042 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有15条消息。
+2026-03-19 00:15:16,042 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 防滑砖地面使用扫地机器人时，建议选择具有强越障能力和良好防滑性能的机型，避免因地面粗糙或凹凸导致打滑或卡困；同时注意定期清理滚刷和边刷，防止防滑砖缝隙中的灰尘和颗粒影响清洁效果或损伤机器。
+2026-03-19 00:32:36,703 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-19 00:32:36,704 - agent - DEBUG - middleware.py:64 - [log_before_model]HumanMessage | 生成月报
+2026-03-19 00:32:39,775 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：fill_context_for_report
+2026-03-19 00:32:39,775 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{}
+2026-03-19 00:32:39,776 - agent - INFO - middleware.py:40 - [tool monitor]工具fill_context_for_report调用成功
+2026-03-19 00:32:40,068 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-19 00:32:40,068 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-03-19 00:32:44,014 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_user_id
+2026-03-19 00:32:44,016 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{}
+2026-03-19 00:32:44,019 - agent - INFO - middleware.py:40 - [tool monitor]工具get_user_id调用成功
+2026-03-19 00:32:44,078 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-19 00:32:44,080 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 1006
+2026-03-19 00:32:45,947 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：get_current_month
+2026-03-19 00:32:45,948 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{}
+2026-03-19 00:32:45,949 - agent - INFO - middleware.py:40 - [tool monitor]工具get_current_month调用成功
+2026-03-19 00:32:46,042 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-19 00:32:46,043 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 2025-09
+2026-03-19 00:32:48,035 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：fetch_external_data
+2026-03-19 00:32:48,036 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'user_id': '1006', 'month': '2025-09'}
+2026-03-19 00:32:48,039 - agent - INFO - middleware.py:40 - [tool monitor]工具fetch_external_data调用成功
+2026-03-19 00:32:49,365 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有9条消息。
+2026-03-19 00:32:49,365 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | {"特征": "150㎡别墅 | 儿童 | 多层", "效率": "跨楼层失败:3次/周\\n玩具避障率:75%", "耗材": "边刷寿命:剩余60天\\n集尘袋消耗:1.2个/月", "对比": "跨楼层导航优化中+清洁效率小幅回升"}
+2026-03-19 00:32:51,570 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-19 00:32:51,573 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': '多层别墅扫地机器人使用建议 跨楼层导航'}
+2026-03-19 00:32:58,196 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-19 00:32:59,451 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有11条消息。
+2026-03-19 00:32:59,451 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 多层别墅使用扫地机器人时，若需跨楼层导航，建议选择支持多楼层地图记忆功能的机型，并在各楼层设置充电座或确保机器人能返回原楼层充电；部分高端型号可通过识别不同楼层环境自动切换地图，但通常需手动将机器人搬运至目标楼层启动清扫。
+2026-03-19 00:33:03,076 - agent - INFO - middleware.py:35 - [tool monitor]执行工具：rag_summarize
+2026-03-19 00:33:03,077 - agent - INFO - middleware.py:36 - [tool monitor]传入参数：{'query': '儿童家庭扫地机器人避障建议 玩具'}
+2026-03-19 00:33:09,257 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
+2026-03-19 00:33:10,091 - agent - INFO - middleware.py:62 - [log_before_model]即将调用模型，带有13条消息。
+2026-03-19 00:33:10,092 - agent - DEBUG - middleware.py:64 - [log_before_model]ToolMessage | 儿童家庭使用扫地机器人时，应确保地面玩具及时收纳，避免障碍物干扰机器人运行；选择具备良好避障功能的机型，可有效识别并绕开散落玩具，提升清洁效率与安全性。
